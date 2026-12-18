@@ -1,0 +1,176 @@
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+.top{
+    min-height:30px;
+    text-align:center;
+    padding-top:3px;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    word-spacing:5px;
+    font-family: 'Roboto', sans-serif;
+}
+.ic{
+        color:teal;
+        border:1px solid teal;
+        height:25px;
+        width:25px;
+        padding:3px;
+        }
+.ic:hover
+{
+background:teal;
+color:white;
+transition:all ease 3s;
+transform:scale(1.2)
+}
+.logo{
+    height:80px;
+}
+.menu{
+    height:80px;
+    background:linear-gradient(to right,white,#008080);
+}
+.menu li a{
+    float:left;
+    /* color:linear-gradient(to right,white); */
+    font-weight:500; 
+    font-size:18px;
+    text-decoration: none;
+    margin-left:30px;
+
+}
+.search{
+    height:80px;
+}
+.btn-search{border:1px solid teal;}
+.gd
+{
+    animation:fadeOutUpAnimation ease 3s;
+    animation-iteration-count:1;
+    animation-fill-mode:forwards;
+}
+
+.top-option{
+    min-height:100px;
+    background:white;
+    position:sticky; top:-5px;width:100%; z-index: 5;
+    border-bottom:1px solid rgb(230, 227, 227);
+}
+.top-option .all-option{min-height:100px;height:auto;background-color: #ffffff;}
+.top-option .card{border:none;height:100px;}
+.top-option .card .card-img-top{height:70px; box-sizing:border-box;}
+.top-option .card .card-body a{text-decoration:none}
+.top-headding{font-size:15px;font-weight: bold; color:teal;}
+
+@keyframes fadeOutUpAnimation{
+    0%{
+    opacity:0;
+    }
+    100%
+    {
+    opacity:1;
+    }
+    }
+
+    .online-deliver {
+        padding: 3rem 0rem;
+        color:teal;
+    }
+    
+    section.online-deliver .card {
+        border: none;
+    }
+    
+    .online-deliver .card .card-img-top {
+        height: 200px;
+        width: 200px;
+        border-radius: 100%;
+        border: 1.5px solid transparent;
+    }
+    
+    .online-deliver .card .card-img-top:hover {
+        border: 1.5px solid darkgray;
+        padding: 2px;
+    }
+    
+    @media (max-width:1200px) {
+        .online-deliver .card .card-img-top {
+    
+            display: block;
+            margin: auto;
+        }
+    
+        .online-deliver .card p {
+            text-align: center;
+        }
+    }
+
+    .popular{
+        min-height:580px;
+        background:linear-gradient(to right,teal,rgb(127, 221, 233));
+    }
+    .popular .card .card-img-top{height:400px;}
+    .popular .card .card-img-top:hover{ border:1px solid teal;transform: scale(1,1.05); transition: all ease 3s;}
+    .Popular_headding{color:white;}
+.p{color:white;}
+
+.futtor{background:teal;border-bottom:1px solid rgb(61, 61, 61);}
+.futtor .futtor-menu{
+min-height:260px;
+height:auto;
+background:teal;
+}
+.futtor .futtor-menu li a{
+    font-size:14px;
+    text-decoration:none;
+}
+.futtor .futtor-menu .futtor-list{
+    height:260px;
+}
+.futtor .futtor-menu .futtor-list p{
+    color:rgb(178, 179, 180);
+}
+
+.bfuttor .bfuttor-item{
+    min-height:65px;
+    height:auto;
+    background:teal;
+}
+.bfuttor .bfuttor-item .futtor-menu li{float:left;}
+.bfuttor .bfuttor-item .futtor-menu li a{text-decoration:none;}
+.bg-gray {
+    height:25px;
+    width:100%;
+    background: #edf1f7;
+}
+.carousel1 .carousel-babyboy{height:400px;}
+.carousel1 .carousel-babyboy .boy-content{height:320px;}
+.carousel1 .carousel-babyboy .item .card{height:300px;}
+.carousel1 .carousel-babyboy .item .card .card-img-top{height:250px;}
+/* .carousel1 .carousel-babyboy .card-footer .add{
+    background:teal;
+    border:none;
+    border-radius:2px;
+} */
+
+.carousel2 .carousel-lahega{height:450px;}
+.carousel2 .carousel-lahega .boy-content{height:370px;}
+.carousel2 .carousel-lahega .item .card{height:350px;}
+.carousel2 .carousel-lahega .item .card .card-img-top{height:300px;}
+
+.happier{height:300px;}
+.happier:hover{
+  transform:scale(1.1);
+  box-shadow:0px 0px 5px 5px #f1f1f1;
+  transition:all ease 1s;
+}
+
+.about-img:hover{
+    transform:scale(1.1);
+  box-shadow:0px 0px 5px 5px #f1f1f1;
+  transition:all ease 1s;
+}
